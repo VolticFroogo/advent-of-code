@@ -61,10 +61,3 @@ func getValue(c byte) int {
 	log.Fatal("Invalid char ", c)
 	return -1
 }
-
-func min(a, b int) int {
-	if a <= b {
-		return a
-	}
-	return b
-}
